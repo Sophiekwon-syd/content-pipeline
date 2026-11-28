@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NSW 학교 상담 신청 안내</title>
+  <style>
+    :root {
+      --paper: #f4f0e5;
+      --cream: #fffdf6;
+      --green: #173d32;
+      --green-2: #285748;
+      --muted: #64756b;
+      --line: #d9dfd1;
+      --lime: #c6f135;
+      --sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; font-family: var(--sans); }
+    body { display: flex; flex-direction: column; align-items: center; gap: 28px; padding: 32px; background: #d8ddd5; color: var(--green); }
+    .card { width: 1080px; height: 1350px; overflow: hidden; position: relative; display: flex; flex-direction: column; padding: 98px 92px 92px; background: var(--paper); }
+    .card::before { content: ""; position: absolute; inset: 0; pointer-events: none; border: 1px solid rgba(23,61,50,.06); }
+    .handle { position: absolute; z-index: 2; top: 62px; right: 88px; font-size: 19px; font-weight: 750; letter-spacing: .12em; color: var(--green); }
+    .eyebrow { font-size: 21px; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; color: var(--green-2); }
+    .content { display: flex; flex: 1; flex-direction: column; justify-content: center; position: relative; z-index: 1; }
+    h1, h2, p { margin: 0; word-break: keep-all; }
+    h1, h2 { color: var(--green); font-weight: 800; letter-spacing: -.045em; line-height: 1.24; }
+    h1 { font-size: 84px; }
+    h2 { font-size: 68px; }
+    p { margin-top: 34px; font-size: 34px; line-height: 1.62; color: #435b50; }
+    .source { position: absolute; left: 92px; bottom: 70px; font-size: 18px; line-height: 1.4; color: var(--muted); }
+    .pill { display: inline-flex; align-items: center; width: fit-content; margin-bottom: 42px; padding: 13px 22px; border-radius: 999px; background: #e4ebd8; color: var(--green); font-size: 19px; font-weight: 750; letter-spacing: .03em; }
+    .accent { color: #416e24; }
+    .cover { background: var(--green); color: var(--cream); }
+    .cover::after { content: ""; position: absolute; width: 530px; height: 530px; right: -116px; bottom: 78px; border: 2px solid rgba(198,241,53,.45); border-radius: 50%; box-shadow: 0 0 0 46px rgba(198,241,53,.07), 0 0 0 92px rgba(198,241,53,.04); }
+    .cover .handle, .cover h1 { color: var(--cream); }
+    .cover .eyebrow { color: var(--lime); }
+    .cover p { max-width: 790px; color: #dbe6d8; font-size: 32px; }
+    .cover .cover-mark { margin-top: 64px; width: 112px; height: 8px; border-radius: 6px; background: var(--lime); }
+    .question { background: var(--cream); }
+    .question h2 { max-width: 850px; }
+    .question p { color: var(--green-2); }
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 54px; }
+    .tile { min-height: 190px; padding: 28px 30px; border-radius: 22px; background: #e7ecde; font-size: 25px; line-height: 1.5; color: var(--green); }
+    .tile strong { display: block; margin-bottom: 9px; font-size: 28px; }
+    .statement { background: var(--green); }
+    .statement .handle, .statement .eyebrow, .statement h2, .statement p { color: var(--cream); }
+    .statement .eyebrow { color: var(--lime); }
+    .number { display: block; margin: 30px 0 10px; color: var(--lime); font-size: 230px; font-weight: 850; letter-spacing: -.08em; line-height: .9; }
+    .statement p { max-width: 780px; color: #dbe6d8; }
+    .sheet { background: var(--cream); }
+    .sheet h2 { font-size: 62px; }
+    .sheet .list { display: grid; gap: 0; margin-top: 28px; }
+    .sheet .item { display: grid; grid-template-columns: 74px 1fr; gap: 18px; align-items: center; padding: 27px 0; border-bottom: 1px solid var(--line); font-size: 30px; line-height: 1.42; color: var(--green); }
+    .sheet .item:last-child { border-bottom: 0; }
+    .sheet .n { color: #6b8b4a; font-size: 24px; font-weight: 800; letter-spacing: .08em; }
+    .note { margin-top: 20px; padding: 23px 26px; border-radius: 16px; background: #edf1e6; color: #53675b; font-size: 22px; line-height: 1.5; }
+    .cta { align-items: center; justify-content: center; text-align: center; background: var(--green); }
+    .cta .handle, .cta h2 { color: var(--cream); }
+    .cta h2 { font-size: 72px; }
+    .cta .cta-line { width: 110px; height: 8px; margin: 48px auto 0; border-radius: 8px; background: var(--lime); }
+    .cta .content { align-items: center; }
+    @media print { body { padding: 0; gap: 0; background: white; } .card { page-break-after: always; } }
+  </style>
+</head>
+<body>
+  <section class="card cover" data-type="cover">
+    <span class="handle">@aussie.umma</span>
+    <div class="content">
+      <div class="eyebrow">NSW 공립학교 학부모 안내</div>
+      <h1 style="margin-top:42px">아이 학교 상담,<br>어디에 문의할까요?</h1>
+      <p>학교생활이 걱정될 때, 부모가 상담 면담을 요청하는 방법과 의뢰서 동의 항목을 살펴봐요.</p>
+      <div class="cover-mark"></div>
+    </div>
+  </section>
+
+  <section class="card question" data-type="hook">
+    <span class="handle">@aussie.umma</span>
+    <div class="content">
+      <div class="pill">먼저 물어봐도 괜찮아요</div>
+      <h2>부모가 먼저<br>면담을 요청해도 될까요?</h2>
+      <p>네. 학교에 연락해 아이의 학습과 웰빙을 위한 상담 연결을 요청할 수 있어요.</p>
+    </div>
+    <div class="source">NSW 교육부 · 학교 상담 서비스 소개</div>
+  </section>
+
+  <section class="card" data-type="body">
+    <span class="handle">@aussie.umma</span>
+    <div class="content">
+      <div class="eyebrow">어떤 걱정을 말할까요?</div>
+      <h2 style="margin-top:34px">학습과 친구 관계도<br>이야기할 수 있어요</h2>
+      <p>학교생활에서 걱정되는 상황을 구체적으로 전해요. 학습, 관계, 정서적 어려움과 관련한 지원을 함께 살펴볼 수 있어요.</p>
+    </div>
+    <div class="source">NSW 교육부 · 학교 상담 서비스 소개</div>
+  </section>
+
+  <section class="card" data-type="example">
+    <span class="handle">@aussie.umma</span>
+    <div class="content">
+      <div class="eyebrow">학교에 연락할 때</div>
+      <h2 style="margin-top:34px">접수 방법부터<br>차근히 확인해요</h2>
+      <p>담당자, 신청 방법, 가능한 일정과 필요한 양식을 물어보세요. 절차와 일정은 학교에 직접 확인해야 해요.</p>
+      <div class="split">
+        <div class="tile"><strong>물어볼 것</strong>누구에게 연락하면 될까요?</div>
+        <div class="tile"><strong>함께 확인</strong>어떤 양식을 준비할까요?</div>
+      </div>
+    </div>
+    <div class="source">문의 문장은 작성자 예시 · 학교별 절차는 다를 수 있어요</div>
+  </section>
+
+  <section class="card" data-type="body">
+    <span class="handle">@aussie.umma</span>
+    <div class="content">
+      <div class="pill">한국어 번역본 제공</div>
+      <h2>한국어로 의뢰서<br>질문을 읽어볼 수 있어요</h2>
+      <p>우려사항, 발달·병력, 이전 평가와 바라는 도움을 묻는 내용을 미리 확인할 수 있어요.</p>
+    </div>
+    <div class="source">NSW 교육부 · 한국어 학생 의뢰서</div>
+  </section>
+
+  <section class="card" data-type="body">
+    <span class="handle">@aussie.umma</span>
+    <div class="content">
+      <div class="eyebrow">작성 언어도 확인해요</div>
+      <h2 style="margin-top:34px">부모 작성란은<br>영어로 적도록 안내돼요</h2>
+      <p>한국어 번역본이 있어도 한국어 제출이 가능하다는 뜻은 아니에요. 작성이 어렵다면 학교에 지원을 문의해요.</p>
+    </div>
+    <div class="source">NSW 교육부 · 한국어 학생 의뢰서</div>
+  </section>
+
+  <section class="card statement" data-type="statement">
+    <span class="handle">@aussie.umma</span>
+    <div class="content">
+      <div class="eyebrow">서명 전, 항목별로 살펴봐요</div>
+      <span class="number">3</span>
+      <h2>가지 동의 항목</h2>
+      <p>평가와 상담, 보고서 작성자에게 연락, 기재한 기관과 정보 교환에 각각 동의 여부를 표시해요.</p>
+    </div>
+    <div class="source" style="color:#dbe6d8">NSW 교육부 · 한국어 학생 의뢰서의 동의 항목</div>
+  </section>
+
+  <section class="card" data-type="body">
+    <span class="handle">@aussie.umma</span>
+    <div class="content">
+      <div class="eyebrow">정보 공유 범위</div>
+      <h2 style="margin-top:34px">비밀보장과 예외를<br>함께 확인해요</h2>
+      <p>법적 의무나 심각한 안전·웰빙 위험에는 예외가 있을 수 있어요. 아이를 지원하는 교직원에게 정보가 전달될 수 있는 범위도 물어보세요.</p>
+    </div>
+    <div class="source">NSW 교육부 · 한국어 서비스 안내와 의뢰서</div>
+  </section>
+
+  <section class="card sheet" data-type="sheet">
+    <span class="handle">@aussie.umma</span>
+    <div class="content">
+      <div class="pill">학교에 연락하기 전 메모</div>
+      <h2>걱정과 질문을<br>짧게 적어두세요</h2>
+      <div class="list">
+        <div class="item"><span class="n">01</span><span>걱정되는 학교생활 상황</span></div>
+        <div class="item"><span class="n">02</span><span>아이가 학교에서 받았으면 하는 도움</span></div>
+        <div class="item"><span class="n">03</span><span>이전 평가자료가 있다면 제출 필요 여부</span></div>
+        <div class="item"><span class="n">04</span><span>접수 담당자와 가능한 일정</span></div>
+        <div class="item"><span class="n">05</span><span>동의 항목과 정보 공유 범위</span></div>
+      </div>
+      <div class="note">작성자가 정리한 준비 메모예요. 공식 필수 제출 목록은 아니에요.</div>
+    </div>
+  </section>
+
+  <section class="card cta" data-type="cta">
+    <span class="handle">@aussie.umma</span>
+    <div class="content">
+      <div class="eyebrow" style="color:var(--lime)">필요할 때 다시 볼 수 있게</div>
+      <h2 style="margin-top:38px">저장하기 →</h2>
+      <div class="cta-line"></div>
+    </div>
+  </section>
+</body>
+</html>
