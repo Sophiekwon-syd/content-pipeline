@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>호주 식품 날짜 표시 읽기</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body { background: #d9d9d2; color: #20231d; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+    .card { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: #f6f4e9; padding: 92px 94px 100px; display: flex; flex-direction: column; justify-content: center; }
+    .card::after { content: ""; position: absolute; width: 430px; height: 430px; border: 2px solid rgba(32,35,29,.08); border-radius: 50%; right: -170px; bottom: -160px; }
+    .dark { background: #20231d; color: #f6f4e9; }
+    .dark::after { border-color: rgba(198,241,53,.14); }
+    .handle { position: absolute; z-index: 2; right: 94px; top: 74px; font-size: 22px; font-weight: 700; letter-spacing: .08em; color: #69705d; }
+    .dark .handle { color: #c6f135; }
+    .eyebrow { color: #687253; font-size: 23px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 34px; }
+    .dark .eyebrow { color: #c6f135; }
+    h1, h2 { margin: 0; font-size: 78px; line-height: 1.27; letter-spacing: -.045em; word-break: keep-all; }
+    .cover h1 { font-size: 90px; line-height: 1.22; max-width: 820px; }
+    .sub { margin-top: 36px; max-width: 820px; color: #696d61; font-size: 36px; line-height: 1.55; word-break: keep-all; }
+    .dark .sub { color: #c8cbbf; }
+    .bodycopy { margin-top: 42px; max-width: 840px; font-size: 39px; line-height: 1.65; word-break: keep-all; }
+    .accent { color: #849e1d; }
+    .dark .accent { color: #c6f135; }
+    .label { display: inline-block; align-self: flex-start; margin-bottom: 34px; border: 2px solid #c6f135; border-radius: 999px; color: #596d0d; padding: 12px 23px; font-size: 21px; font-weight: 800; letter-spacing: .04em; }
+    .dark .label { color: #c6f135; }
+    .big-word { font-size: 92px; font-weight: 900; line-height: 1.1; letter-spacing: -.04em; }
+    .sheet { justify-content: flex-start; padding-top: 170px; }
+    .sheet h2 { font-size: 67px; }
+    .checklist { display: grid; gap: 22px; margin-top: 54px; }
+    .check { border-left: 8px solid #c6f135; padding: 15px 0 15px 27px; font-size: 34px; font-weight: 700; line-height: 1.4; }
+    .sheet .bodycopy { font-size: 29px; margin-top: 38px; color: #64695b; }
+    .cta { align-items: center; text-align: center; }
+    .cta .call { font-size: 90px; font-weight: 900; letter-spacing: -.04em; }
+    .cta .sub { font-size: 32px; }
+    @media print { body { background: transparent; } }
+  </style>
+</head>
+<body>
+  <section class="card dark cover">
+    <span class="handle">@aussie.umma</span>
+    <div class="eyebrow">호주 식품 라벨 읽기</div>
+    <h1>호주 식품 날짜,<br>이렇게 읽어요</h1>
+    <p class="sub">아이 간식의 <span class="accent">Use by</span>와<br><span class="accent">Best before</span></p>
+  </section>
+
+  <section class="card">
+    <span class="handle">@aussie.umma</span>
+    <span class="label">대표 표시 2가지</span>
+    <h2>날짜는 같은데<br>뜻도 같을까요?</h2>
+    <p class="bodycopy">포장에 적힌 날짜 앞의 영어 문구부터 확인해요. 대표적인 두 표시가 알려주는 내용은 서로 달라요.</p>
+  </section>
+
+  <section class="card">
+    <span class="handle">@aussie.umma</span>
+    <div class="eyebrow">안전과 관련된 날짜</div>
+    <div class="big-word">Use by</div>
+    <p class="bodycopy">이 날짜가 지난 식품은 먹지 않아요. NSW 안내는 Use by가 지난 식품을 판매할 수 없다고 설명해요.</p>
+  </section>
+
+  <section class="card">
+    <span class="handle">@aussie.umma</span>
+    <span class="label">겉모습으로 대신하지 않기</span>
+    <h2>멀쩡해 보여도<br>기준은 같아요</h2>
+    <p class="bodycopy">Use by가 지났다면 냄새나 외관이 괜찮아 보여도 먹지 않아요. 포장에 적힌 보관 조건도 함께 확인해요.</p>
+  </section>
+
+  <section class="card">
+    <span class="handle">@aussie.umma</span>
+    <div class="eyebrow">품질을 설명하는 표시</div>
+    <div class="big-word">Best before</div>
+    <p class="bodycopy">날짜 이후 맛과 식감이 달라질 수 있어요. 표시대로 보관했는지, 포장과 식품 상태도 살펴봐요.</p>
+  </section>
+
+  <section class="card">
+    <span class="handle">@aussie.umma</span>
+    <span class="label">개봉 후 안내</span>
+    <h2>보관 문구도<br>함께 읽어요</h2>
+    <p class="bodycopy">개봉 후 냉장 보관이나 사용기간 안내가 있다면 그 조건을 따라요. 안내와 기간은 제품마다 다를 수 있어요.</p>
+  </section>
+
+  <section class="card dark">
+    <span class="handle">@aussie.umma</span>
+    <div class="eyebrow">함께 확인할 기준</div>
+    <h2>날짜와 보관<br><span class="accent">조건을 같이</span> 봐요</h2>
+    <p class="bodycopy">날짜가 남아 있어도 포장 상태와 표시된 보관 조건을 확인해요. 날짜만으로 보관 상태까지 알 수는 없어요.</p>
+  </section>
+
+  <section class="card">
+    <span class="handle">@aussie.umma</span>
+    <span class="label">가족이 함께 보는 메모</span>
+    <h2>개봉 날짜를<br>적어두면 편해요</h2>
+    <p class="bodycopy">개봉일 메모는 정리 팁이에요. 원래 날짜와 보관 안내를 가리지 않는 곳에 적어두고 함께 확인해요.</p>
+  </section>
+
+  <section class="card sheet">
+    <span class="handle">@aussie.umma</span>
+    <div class="eyebrow">저장용 확인 메모</div>
+    <h2>간식 꺼내기 전<br>확인할 것</h2>
+    <div class="checklist">
+      <div class="check">날짜 종류, Use by 또는 Best before</div>
+      <div class="check">포장에 적힌 날짜와 보관 조건</div>
+      <div class="check">개봉 후 냉장·사용 안내</div>
+      <div class="check">포장 상태와 식품 상태</div>
+    </div>
+    <p class="bodycopy">제품별 안내를 확인하고, 모든 식품에 같은 추가 기간을 적용하지 않아요.</p>
+  </section>
+
+  <section class="card dark cta">
+    <span class="handle">@aussie.umma</span>
+    <div class="eyebrow">다음 장보기 때 다시 보기</div>
+    <div class="call">저장하기 →</div>
+    <p class="sub">날짜 종류와 보관 문구를<br>함께 확인해요</p>
+  </section>
+</body>
+</html>
