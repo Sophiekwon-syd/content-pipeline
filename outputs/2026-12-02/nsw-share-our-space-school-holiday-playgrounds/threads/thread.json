@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "slug": "nsw-share-our-space-school-holiday-playgrounds",
+  "format": "information",
+  "topic_tag": "호주육아",
+  "posts": [
+    {
+      "text": "방학에 아이랑 갈 곳을 찾을 때, 동네 학교 운동장도 열려 있는지 볼 수 있어요. NSW Share Our Space 지도에서 학교별 날짜와 시간, 지정 출입구를 따로 확인해요. 학교마다 개방 일정이 달라요."
+    },
+    {
+      "text": "NSW 교육부 FAQ에 따르면 일반 개방 시간에는 학교 화장실과 매점이 닫혀 있어요.\nhttps://www.schoolinfrastructure.nsw.gov.au/what-we-do/we-support-communities/share-our-space/find-a-participating-school"
+    }
+  ],
+  "sources": [
+    "https://www.schoolinfrastructure.nsw.gov.au/what-we-do/we-support-communities/share-our-space/find-a-participating-school",
+    "https://www.schoolinfrastructure.nsw.gov.au/what-we-do/we-support-communities/share-our-space/sos_faqs"
+  ]
+}
