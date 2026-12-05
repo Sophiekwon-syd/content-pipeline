@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "slug": "nsw-family-beachwatch-water-quality-guide",
+  "format": "observation",
+  "topic_tag": "호주육아",
+  "posts": [
+    {
+      "text": "물빛이 맑아 보여도 오늘 수질은 눈으로만 판단하기 어렵네요. Beachwatch의 ‘Unavailable’은 안전 판정이 아니라 당일 예보가 없다는 뜻이에요. 현장 표지와 오염 징후도 함께 확인해요."
+    }
+  ],
+  "sources": [
+    "https://www.beachwatch.nsw.gov.au/whatIsBeachwatch/safeToSwim",
+    "https://www.beachwatch.nsw.gov.au/frequently-asked-questions"
+  ]
+}
