@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "slug": "nsw-school-opal-2027-update-or-renew",
+  "format": "observation",
+  "topic_tag": "호주육아",
+  "posts": [
+    {
+      "text": "학년이 바뀌고 학교가 달라져도 통학카드까지 새로 받아야 하는 건 아니더라고요.\n\n무료 통학 자격이 이어지고 주소나 학교 정보가 그대로면 기존 School Opal이 자동 갱신돼요. 전학이나 이사는 카드를 챙겨 둔 채 Update에서 내용을 바꾸고, 분실·파손은 Replace로 재발급을 신청해요.\n\n방학에 가방을 비울 때 카드도 같이 확인해두면 새 학기 준비가 조금 덜 헷갈려요."
+    },
+    {
+      "text": "NSW School Opal은 승인된 통학에만 쓸 수 있고, 시드니와 주변 지역에서 분실·파손 카드를 재발급하면 10호주달러예요. Transport for NSW 안내: https://transportnsw.info/tickets-fares/eligibility-concessions/school-student-travel/replace-your-school-opal-card-or-travel"
+    }
+  ],
+  "sources": [
+    "https://transportnsw.info/tickets-fares/eligibility-concessions/school-student-travel/apply-for-school-travel-pass-or-school",
+    "https://transportnsw.info/tickets-fares/eligibility-concessions/school-student-travel/update-or-renew-school-travel-pass",
+    "https://transportnsw.info/tickets-fares/eligibility-concessions/school-student-travel/replace-your-school-opal-card-or-travel"
+  ]
+}
