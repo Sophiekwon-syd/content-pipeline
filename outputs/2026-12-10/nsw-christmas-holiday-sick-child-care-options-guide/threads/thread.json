@@ -8,12 +8,14 @@
       "text": "NSW는 올해 12월 25일부터 28일까지 나흘을 연달아 쉬네요.\n\n그 사이 밤에 아이 열이 오르면 다들 어디부터 연락하세요? Healthdirect에 먼저 전화하는 편인지, 동네 Urgent Care Clinic부터 찾는 편인지 궁금해요."
     },
     {
-      "text": "위급하면 000이고, 애매할 때는 Healthdirect 1800 022 222에서 24시간 간호사가 받아 준대요. Medicare Urgent Care Clinic은 예약 없이 가는 벌크빌링인데 공휴일 시간은 클리닉마다 달라서, 연휴 전에 지도에서 미리 봐 두면 좋겠어요.\nhttps://www.healthdirect.gov.au/after-hours-health-services"
+      "text": "위급하면 000이에요. 생후 3개월 이하 아기가 38°C 이상이면 바로 응급실로 가거나 000에 전화해요. 애매하면 Healthdirect 1800 022 222에서 24시간 간호사 상담을 받을 수 있어요. 상담은 무료지만 휴대전화 통화료가 붙을 수 있어요. Medicare Urgent Care Clinic은 예약 없이 이용할 수 있고, 공휴일 시간은 클리닉마다 달라요.\nhttps://www.healthdirect.gov.au/after-hours-health-services"
     }
   ],
   "sources": [
     "https://www.healthdirect.gov.au/after-hours-health-services",
     "https://www.health.gov.au/find-a-medicare-ucc",
-    "https://www.nsw.gov.au/about-nsw/public-holidays"
+    "https://www.nsw.gov.au/about-nsw/public-holidays",
+    "https://www.healthdirect.gov.au/symptoms/fever-in-children-infographic",
+    "https://www.poisonsinfo.nsw.gov.au/first-aid"
   ]
 }
