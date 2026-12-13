@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "slug": "australia-bringing-child-medicine-from-korea-guide",
+  "format": "information",
+  "topic_tag": "호주육아",
+  "posts": [
+    {
+      "text": "한국에서 받은 아이 약, 호주에 들고 올 때랑 택배로 받을 때 필요한 서류가 다르대.\n\n아이랑 같이 입국하면 최대 3개월치까지 되고, 처방약은 영문 처방전이나 의사 편지를 챙기면 돼.\n\n근데 택배는 호주에서 처방약이면 호주 처방전이나 서면 승인이 있어야 한대. 전자처방전은 안 되고."
+    },
+    {
+      "text": "입국신고서에서 약은 1번, 한약이나 약초는 7번이야.\n\n아이 비타민도 신고 대상이고, 헷갈리면 '네'에 표시하라고 카드에 적혀 있어.\n\n감기약은 코데인이 들어 있으면 함량과 상관없이 서류가 필요하니까 성분표부터 봐.",
+      "reply_to": 0
+    }
+  ],
+  "sources": [
+    "https://www.odc.gov.au/travellers/travelling-or-australia-medicines-and-medical-devices",
+    "https://www.tga.gov.au/products/unapproved-therapeutic-goods/access-pathways/personal-importation-scheme",
+    "https://www.abf.gov.au/entering-leaving-australia/files/ipc-sample-korean.pdf"
+  ]
+}
