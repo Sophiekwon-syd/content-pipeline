@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, initial-scale=1">
+<title>아이가 뱀에 물렸을 때 순서</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#222;font-family:"Apple SD Gothic Neo","Noto Sans KR",-apple-system,BlinkMacSystemFont,sans-serif;color:#F8FAFC;-webkit-font-smoothing:antialiased}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden;padding:170px 84px 84px;background:#0B0F17;display:flex;flex-direction:column;justify-content:center;gap:44px;word-break:keep-all;overflow-wrap:normal}
+.handle{position:absolute;z-index:2;top:72px;right:84px;font-size:36px;font-weight:700;line-height:1.2;color:inherit}
+h1,h2{font-weight:800;letter-spacing:-.04em;line-height:1.2}
+h2{font-size:84px}
+.lead{font-size:46px;line-height:1.45;font-weight:500;letter-spacing:-.03em;color:#E2E8F0}
+.source{font-size:30px;line-height:1.4;font-weight:500;letter-spacing:-.01em;color:#A9B4C4}
+.ac{color:#C6F135}
+.bl{color:#7DB0FF}
+.panel{background:#171E2B;border-radius:32px;padding:44px 48px}
+svg{display:block}
+/* cover */
+.cover{background:#C6F135;color:#0B0F17;justify-content:flex-start;padding-top:190px;gap:34px}
+.cover h1{font-size:150px;line-height:1.13}
+.cover .lead{color:#0B0F17;font-weight:600}
+.cover .art{position:absolute;right:0;bottom:0}
+/* hook */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.pair .panel{display:flex;flex-direction:column;align-items:center;gap:26px;font-size:46px;font-weight:800;letter-spacing:-.03em;text-align:center}
+.pair .no{border:6px solid #F87171}
+.pair .yes{border:6px solid #C6F135}
+.pair small{display:block;font-size:34px;font-weight:500;color:#CBD5E1;line-height:1.35}
+/* number */
+.hero{font-size:250px;line-height:1.04;font-weight:800;letter-spacing:-.06em;color:#C6F135;margin-left:-8px}
+.note{border-left:10px solid #3B82F6;padding:6px 0 6px 32px;font-size:42px;line-height:1.42;letter-spacing:-.03em;color:#E2E8F0}
+/* call */
+.call{display:flex;gap:28px}
+.call .panel{flex:1;display:flex;flex-direction:column;gap:12px}
+.call b{font-size:150px;line-height:1;font-weight:800;letter-spacing:-.04em;color:#C6F135}
+.call .alt b{color:#7DB0FF}
+.call span{font-size:38px;line-height:1.35;font-weight:600;letter-spacing:-.03em;color:#D3DBE6}
+/* steps */
+.steps{display:flex;flex-direction:column;gap:22px}
+.step{display:flex;align-items:center;gap:40px;background:#171E2B;border-radius:32px;padding:34px 44px}
+.step b{font-size:96px;line-height:1;font-weight:800;color:#C6F135;min-width:64px;position:relative;top:8px}
+.step p{font-size:48px;line-height:1.3;font-weight:700;letter-spacing:-.04em}
+/* compare */
+.compare{gap:32px}
+.side{border-radius:0 0 32px 32px;border-top:12px solid #C6F135;padding:34px 48px 38px;display:flex;flex-direction:column;gap:14px}
+.side.warn{border-color:#F87171}
+.tag{font-size:40px;font-weight:800;color:#C6F135;letter-spacing:-.02em}
+.warn .tag{color:#F87171}
+.side strong{font-size:56px;line-height:1.28;font-weight:800;letter-spacing:-.04em}
+.side span{font-size:38px;line-height:1.42;letter-spacing:-.03em;color:#D3DBE6}
+/* statement */
+.statement{background:#000;gap:56px}
+.statement h2{font-size:128px;line-height:1.14}
+/* document */
+.doc{background:#F8FAFC;color:#0B0F17;border-radius:24px;padding:24px 48px}
+.doc p{display:flex;align-items:center;gap:28px;font-size:52px;font-weight:700;letter-spacing:-.03em;padding:28px 0;border-bottom:3px solid #D5DCE6}
+.doc p:last-child{border:0}
+.doc p b{font-size:60px;font-weight:800;color:#1D4ED8;min-width:50px}
+/* sheet */
+.sheet{background:#F8FAFC;color:#0B0F17;padding:150px 64px 56px;gap:20px}
+.sheet h2{font-size:68px}
+.rows{border-top:6px solid #0B0F17}
+.row{display:grid;grid-template-columns:168px 1fr;align-items:center;padding:17px 0;border-bottom:2px solid #C3CCD8;font-size:38px;line-height:1.34;letter-spacing:-.035em;font-weight:500}
+.row b{font-weight:800;color:#1D4ED8}
+.row b.red{color:#DC2626}
+.sheet .source{color:#475569}
+/* cta */
+.cta .btn{align-self:flex-start;background:#C6F135;color:#0B0F17;border-radius:36px;padding:52px 60px 36px;font-size:124px;line-height:1.1;font-weight:800;letter-spacing:-.04em;white-space:nowrap}
+</style>
+</head>
+<body>
+
+<section class="card cover"><div class="handle">@aussie.umma</div>
+<h1>아이가<br>뱀에 물렸을 때<br>순서</h1>
+<p class="lead">000 신고부터 압박붕대 감는 법까지,<br>호주 공식 안내를 모았어요.</p>
+<svg class="art" width="720" height="470" viewBox="0 0 720 470" fill="none" aria-hidden="true">
+<rect x="250" y="150" width="470" height="320" rx="40" fill="#0B0F17"/>
+<path d="M250 230h470" stroke="#C6F135" stroke-width="10"/>
+<path d="M320 290h330M320 340h330M320 390h330" stroke="#F8FAFC" stroke-width="22" stroke-linecap="round"/>
+<path d="M60 470V330a70 70 0 0 1 70-70h0a70 70 0 0 1 70 70v140" fill="#F8FAFC" stroke="#0B0F17" stroke-width="14"/>
+<path d="M60 360h140M60 410h140" stroke="#3B82F6" stroke-width="16"/>
+</svg></section>
+
+<section class="card body"><div class="handle">@aussie.umma</div>
+<h2>아프지 않아도<br>바로 <span class="ac">000</span>이에요</h2>
+<div class="call">
+<div class="panel" style="width:100%"><b>000</b><span>증상을 기다리지 말고<br>바로 구급차를 불러요</span></div>
+</div>
+<p class="lead">안전하면 아이를 바로 눕히고<br>걷게 하지 않아요.</p>
+<p class="note">반응 없고 정상 호흡이 없으면 CPR이 먼저예요.</p>
+<p class="note">반응은 없지만 정상 호흡이면 옆으로 눕혀<br>기도와 호흡을 계속 확인해요.</p>
+<p class="source">출처: Healthdirect, SCHN</p></section>
+
+<section class="card hook"><div class="handle">@aussie.umma</div>
+<h2>뱀에 물렸다면<br>먼저 할 일은<br>씻기가 아니에요</h2>
+<div class="pair">
+<div class="panel no">하지 않아요<small>씻기·자르기<br>빨기</small></div>
+<div class="panel yes"><span class="ac">호주 공식 안내</span><small>씻지 않아요<br>그대로 두고 붕대</small></div>
+</div>
+<p class="lead">물린 자리에 남은 독이<br>병원에서 단서가 될 수 있어서예요.</p>
+<p class="source">출처: Healthdirect, 시드니 어린이병원 네트워크(SCHN)</p></section>
+
+<section class="card body"><div class="handle">@aussie.umma</div>
+<h2 style="font-size:74px">넓은 탄력 붕대,<br>이 순서로 감아요</h2>
+<div class="steps">
+<div class="step"><b>1</b><p>물린 자리 위를<br>먼저 감아요</p></div>
+<div class="step"><b>2</b><p>물린 팔이나 다리 전체를<br>손가락→어깨 또는 발가락→엉덩이까지 감아요</p></div>
+<div class="step"><b>3</b><p>부목으로 곧게<br>고정해요</p></div>
+</div>
+<p class="source">출처: SCHN, 멜버른 로열 어린이병원(RCH)</p></section>
+
+<section class="card compare"><div class="handle">@aussie.umma</div>
+<h2 style="font-size:76px">얼마나 세게<br>감아야 할까요?</h2>
+<div class="panel side"><p class="tag">이 정도로</p><strong>발목 삐었을 때처럼<br>단단하게</strong><span>피를 막는 게 아니라 독이 림프로 퍼지는 속도를 늦추는 용도예요.</span></div>
+<div class="panel side warn"><p class="tag">너무 세요</p><strong>저리다고 하거나<br>피부색이 변하면</strong><span>그만큼 세게 감지는 않아요.</span></div>
+<p class="source">출처: RCH, SCHN, Healthdirect</p></section>
+
+<section class="card body"><div class="handle">@aussie.umma</div>
+<h2>부목을 대고<br><span class="ac">눕혀요</span></h2>
+<p class="lead">바로 눕히고 걷게 하지 않아요.<br>물린 팔다리를 고정해<br>완전히 가만히 둬요.</p>
+<p class="note">붕대가 없으면 수건, 옷,<br>스타킹이나 양말로도 감을 수 있어요.</p>
+<p class="source">출처: SCHN</p></section>
+
+<section class="card statement"><div class="handle">@aussie.umma</div>
+<h2>뱀을 잡거나<br><span class="ac">가까이 가지</span><br>않아요</h2>
+<p class="lead">병원은 혈액검사로 독을 확인하고<br>지역에 흔한 뱀에 맞춰 항독소를 골라요.</p></section>
+
+<section class="card body document"><div class="handle">@aussie.umma</div>
+<h2 style="font-size:76px">시간과 위치를<br>기록해요</h2>
+<div class="doc">
+<p><b>1</b>물린 시각</p><p><b>2</b>붕대 감은 시각</p><p><b>3</b>가능하면 붕대에 위치 표시</p>
+</div>
+<p class="note">붕대는 풀지 않아요.<br>병원에서 의료진이 풀어요.</p>
+<p class="source">출처: Healthdirect, RCH</p></section>
+
+<section class="card sheet"><div class="handle">@aussie.umma</div>
+<h2>뱀 물림 응급처치 카드</h2>
+<div class="rows">
+<div class="row"><b>신고</b><p>증상 없어도 바로 000<br>안전하면 눕히고 걷지 않기</p></div>
+<div class="row"><b>호흡</b><p>반응 없고 정상 호흡 없으면 CPR<br>반응 없고 정상 호흡이면 옆으로 눕혀 확인</p></div>
+<div class="row"><b>붕대</b><p>물린 팔이나 다리만, 물린 자리 위부터<br>손가락→어깨 또는 발가락→엉덩이</p></div>
+<div class="row"><b>고정</b><p>눕혀 부목 고정, 걷게 하지 않기</p></div>
+<div class="row"><b>기록</b><p>물린·붕대 시각, 가능하면 위치 표시</p></div>
+<div class="row"><b class="red">하지<br>않기</b><p>씻기, 자르기, 빨기<br>지혈대로 묶기, 뱀 잡기</p></div>
+<div class="row"><b>머리·목</b><p>붕대 없이 진정시키고 기다리기</p></div>
+</div>
+<p class="source">출처: Healthdirect, SCHN, RCH (2026년 12월 16일 확인)</p></section>
+
+<section class="card cta"><div class="handle">@aussie.umma</div>
+<h2 style="font-size:92px">머리·목에는<br><span class="ac">압박하지 않아요</span></h2>
+<p class="lead" style="font-size:54px">몸통은 호흡과 가슴 움직임을<br>방해하지 않고 000 안내를 따라요.</p>
+<p class="note">팔다리 붕대는 의료진이 풀 때까지<br>그대로 둬요. 캠핑 전 저장해 두세요.</p></section>
+
+</body>
+</html>
