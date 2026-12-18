@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "slug": "australia-child-gp-medicare-claim-guide",
+  "format": "information",
+  "topic_tag": "호주육아",
+  "posts": [
+    {
+      "text": "아이 GP 진료비를 다 냈어도 병원에서 메디케어 청구를 이미 해줬을 수 있대.\n\n영수증에 ‘Statement of claim and benefit payment’가 있는지, myGov의 최근 청구 내역에 진료가 보이는지 먼저 확인하면 돼. 이미 처리 중인 건은 다시 신청하지 않아도 돼."
+    },
+    {
+      "text": "온라인으로 대신 신청할 땐 결제한 보호자와 아이가 같은 Medicare 카드에 있는지 확인해. 같은 카드가 아니라면 진료한 의료인에게 청구를 부탁하거나 우편, 서비스센터로 신청하는 방법을 확인해 봐.\n\n청구서와 결제 증빙도 챙기고, 환자 칸에는 실제 진료받은 아이 이름을 골라야 해."
+    }
+  ],
+  "sources": [
+    "https://www.servicesaustralia.gov.au/medicare-claims?context=60092",
+    "https://www.servicesaustralia.gov.au/medicare-online-account-help-make-medicare-claim"
+  ]
+}
