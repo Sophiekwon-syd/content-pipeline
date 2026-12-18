@@ -132,23 +132,50 @@ try {
       if (!ready) { console.warn(`  [fail] ${job.slug}/${job.name} — no image rendered`); retry.push(job); await page.close(); continue; }
       await sleep(1500);
 
-      // Capture the generated image element directly. Gemini may serve images
-      // cross-origin, which taints canvas even when the image is visibly loaded.
-      const imageIndex = await page.evaluate((baseline) => {
+      // Fetch bytes from the newly rendered image source directly; never log
+      // the source URL. This avoids browser screenshot UI and canvas CORS.
+      const imageSource = await page.evaluate((baseline) => {
         const large = [...document.querySelectorAll('img')].filter((e) => e.naturalWidth > 400);
         const isNew = (e) => !baseline.includes(e.currentSrc || e.src);
         const el = large.filter(isNew).pop()
           || large.filter((e) => (/^blob:|googleusercontent/.test(e.currentSrc || e.src) || /generated/i.test(e.alt || ''))).pop();
-        return el ? [...document.querySelectorAll('img')].indexOf(el) : -1;
+        if (!el) return null;
+        const url = new URL(el.currentSrc || el.src);
+        return { index: [...document.querySelectorAll('img')].indexOf(el), href: url.href, protocol: url.protocol };
       }, baselineImageSources);
-      if (imageIndex < 0) { console.warn(`  [fail] ${job.slug}/${job.name} — could not select image`); retry.push(job); await page.close(); continue; }
+      if (!imageSource) { console.warn(`  [fail] ${job.slug}/${job.name} — could not select image`); retry.push(job); await page.close(); continue; }
+
+      let imageBytes;
+      if (imageSource.protocol === 'blob:') {
+        try {
+          const base64 = await page.evaluate(async (index) => {
+            const el = [...document.querySelectorAll('img')][index];
+            const response = await fetch(el.currentSrc || el.src);
+            if (!response.ok) throw new Error('image fetch failed');
+            const bytes = new Uint8Array(await response.arrayBuffer());
+            let binary = '';
+            for (let i = 0; i < bytes.length; i += 0x8000) binary += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+            return btoa(binary);
+          }, imageSource.index);
+          imageBytes = Buffer.from(base64, 'base64');
+        } catch {
+          throw new Error('could not read generated blob image bytes');
+        }
+      } else if (imageSource.protocol === 'http:' || imageSource.protocol === 'https:') {
+        try {
+          const response = await ctx.request.get(imageSource.href);
+          if (!response.ok()) throw new Error('image request failed');
+          imageBytes = await response.body();
+        } catch {
+          throw new Error('could not fetch generated image bytes');
+        }
+      } else {
+        throw new Error(`unsupported generated image protocol: ${imageSource.protocol}`);
+      }
 
       const raw = path.join(job.imgDir, `.${job.name}.raw.png`);
-      await page.locator('img').nth(imageIndex).screenshot({ path: raw });
-      // crop bottom ~20% (Gemini ✦ watermark, bottom-right) — proportional so it
-      // works whatever height the canvas captured, without over-letterboxing.
-      // 12% was not enough: the ✦ sits ~82% down on some renders and survived.
-      await exec('ffmpeg', ['-y', '-i', raw, '-vf', 'crop=iw:trunc(ih*0.80):0:0', job.out]);
+      await fs.writeFile(raw, imageBytes);
+      await exec('ffmpeg', ['-y', '-i', raw, '-vf', 'crop=iw:ih-160:0:0', job.out]);
       await fs.rm(raw).catch(() => {});
       console.log(`  [ok] ${job.slug}/${job.name}`);
       made++;
