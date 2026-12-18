@@ -110,41 +110,41 @@ try {
       const box = page.locator('div[contenteditable="true"][role="textbox"], textarea').first();
       await box.click();
       await sleep(500);
+      // Remember existing image sources so the page chrome or an older result
+      // cannot satisfy the wait for this prompt's newly rendered image.
+      const baselineImageSources = await page.evaluate(() =>
+        [...document.querySelectorAll('img')].map((e) => e.currentSrc || e.src));
       await page.keyboard.type(`이미지 생성해줘. ${job.prompt}`); // type, not fill — fill breaks Gemini's editor
       await sleep(800);
       await page.keyboard.press('Enter');
 
-      // wait for a real generated image (blob/googleusercontent, naturalWidth > 400)
+      // Gemini may serve generated images through URLs/alt text that differ
+      // from the old blob/googleusercontent heuristic. Prefer a newly added
+      // large image, with the metadata heuristic only as a fallback.
       let ready = false;
       for (let i = 0; i < 120; i++) { // up to ~240s (Gemini often needs >90s)
         await sleep(2000);
-        const n = await page.evaluate(() =>
+        const n = await page.evaluate((baseline) =>
           [...document.querySelectorAll('img')].filter((e) => e.naturalWidth > 400
-            && (/^blob:|googleusercontent/.test(e.src) || /generated/i.test(e.alt || ''))).length);
+            && !baseline.includes(e.currentSrc || e.src)).length, baselineImageSources);
         if (n > 0) { ready = true; break; }
       }
       if (!ready) { console.warn(`  [fail] ${job.slug}/${job.name} — no image rendered`); retry.push(job); await page.close(); continue; }
       await sleep(1500);
 
-      // grab the image bytes via canvas — the img is a same-origin blob so it
-      // doesn't taint the canvas, and this avoids CSP (fetch is blocked) and
-      // the fragile hover/download-button dance.
-      const dataUrl = await page.evaluate(() => {
-        const el = [...document.querySelectorAll('img')]
-          .filter((e) => e.naturalWidth > 400 && (/^blob:|googleusercontent/.test(e.src) || /generated/i.test(e.alt || '')))
-          .pop();
-        if (!el) return null;
-        try {
-          const c = document.createElement('canvas');
-          c.width = el.naturalWidth; c.height = el.naturalHeight;
-          c.getContext('2d').drawImage(el, 0, 0);
-          return c.toDataURL('image/png');
-        } catch { return null; }
-      });
-      if (!dataUrl) { console.warn(`  [fail] ${job.slug}/${job.name} — could not read image bytes`); retry.push(job); await page.close(); continue; }
+      // Capture the generated image element directly. Gemini may serve images
+      // cross-origin, which taints canvas even when the image is visibly loaded.
+      const imageIndex = await page.evaluate((baseline) => {
+        const large = [...document.querySelectorAll('img')].filter((e) => e.naturalWidth > 400);
+        const isNew = (e) => !baseline.includes(e.currentSrc || e.src);
+        const el = large.filter(isNew).pop()
+          || large.filter((e) => (/^blob:|googleusercontent/.test(e.currentSrc || e.src) || /generated/i.test(e.alt || ''))).pop();
+        return el ? [...document.querySelectorAll('img')].indexOf(el) : -1;
+      }, baselineImageSources);
+      if (imageIndex < 0) { console.warn(`  [fail] ${job.slug}/${job.name} — could not select image`); retry.push(job); await page.close(); continue; }
 
       const raw = path.join(job.imgDir, `.${job.name}.raw.png`);
-      await fs.writeFile(raw, Buffer.from(dataUrl.split(',')[1], 'base64'));
+      await page.locator('img').nth(imageIndex).screenshot({ path: raw });
       // crop bottom ~20% (Gemini ✦ watermark, bottom-right) — proportional so it
       // works whatever height the canvas captured, without over-letterboxing.
       // 12% was not enough: the ✦ sits ~82% down on some renders and survived.
