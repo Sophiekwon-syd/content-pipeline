@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "slug": "nsw-public-transport-child-lost-bag-guide",
+  "format": "information",
+  "topic_tag": "호주육아",
+  "posts": [
+    {
+      "text": "NSW에서 아이 가방을 대중교통에 두고 내렸다면 이용한 서비스를 먼저 확인해요.\n\n시드니 광역 버스와 기차, 메트로 등은 Transport for NSW 공식 양식에서 신고할 수 있어요. 시간과 노선, 승하차 장소, 가방 특징을 적고 확인 메일의 번호를 보관해요.\n\nhttps://transportnsw.info/help-contact/report-lost-property"
+    },
+    {
+      "text": "Sydney Trains와 NSW TrainLink 열차나 역에서는 직원이 분실물을 먼저 7일 동안 보관해요. 등록 Opal 카드를 잃어버렸다면 별도로 신고해요. 다른 서비스의 신고처도 공식 안내에서 확인해요.\n\nhttps://transportnsw.info/help-contact/lost-property"
+    }
+  ],
+  "sources": [
+    "https://transportnsw.info/help-contact/lost-property",
+    "https://transportnsw.info/help-contact/report-lost-property"
+  ]
+}
