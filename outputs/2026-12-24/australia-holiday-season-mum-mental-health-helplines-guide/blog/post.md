@@ -11,13 +11,13 @@
 
 크리스마스인데 마음이 자꾸 가라앉는다면, 연휴에도 전화를 받아주는 곳이 있어요. 지금 나나 아이가 안전하지 않다고 느껴지면 바로 000에 전화해요. 시간에 상관없이 누군가와 이야기하고 싶다면 Lifeline 13 11 14가 크리스마스 당일에도 24시간 열려 있어요.
 
-임신 중이거나 아이를 키우는 부모를 위한 PANDA 헬프라인 1300 726 306은 2026년 연말에 12월 25일 하루만 쉬어요. 아래에 창구별 운영 시간과 한국어로 연결하는 방법을 차례로 정리했어요.
+임신 중부터 아기가 12개월이 될 때까지 부모와 지원자를 위한 PANDA 헬프라인 1300 726 306은 2026/27년 연휴 중 12월 25일에 쉬어요. 아래에 창구별 운영 시간과 한국어로 연결하는 방법을 차례로 정리했어요.
 
 > 연휴에 저장해둘 상담 번호
 > 위급하거나 안전하지 않을 때: 000
 > Lifeline (24시간 전화): 13 11 14, 문자 0477 13 11 14
-> PANDA 헬프라인 (임신·육아 초기 부모): 1300 726 306
-> Beyond Blue (24시간 전화): 1300 22 4636
+> PANDA 헬프라인 (임신 중~아기 12개월, 지원자 포함): 1300 726 306
+> Beyond Blue (24시간 전화·웹채팅): 1300 22 4636
 > Medicare Mental Health (평일 낮): 1800 595 212
 > TIS 한국어 통역 (24시간): 131 450
 
@@ -35,19 +35,19 @@ PANDA의 연휴 안내 페이지도 연말의 경제적 부담이 스트레스�
 
 창구마다 연휴 운영 방식이 꽤 달라요. 각 기관 공식 안내를 기준으로 공휴일 3일을 나란히 놓아 봤어요.
 
-| 창구 | 번호 | 12월 25일(금) | 12월 28일(월) | 1월 1일(금) | 참고 |
+| 창구 | 번호 | 12월 25일(금) | 12월 28일(월) | 2027년 1월 1일(금) | 참고 |
 |---|---|---|---|---|---|
 | PANDA 헬프라인 | 1300 726 306 | 휴무 | 9:00~16:00 | 9:00~16:00 | 임신·육아 초기 부모 대상, 무료 |
 | Medicare Mental Health | 1800 595 212 | 휴무 | 휴무 | 휴무 | 평일 8:30~17:00, 무료 |
 | Lifeline | 13 11 14 | 24시간 | 24시간 | 24시간 | 문자·온라인 채팅도 24시간 |
-| Beyond Blue | 1300 22 4636 | 24시간 | 24시간 | 24시간 | 전화 무료, 채팅은 시간 제한 |
+| Beyond Blue | 1300 22 4636 | 24시간 | 24시간 | 24시간 | 전화·웹채팅 24시간, 웹채팅 무료 |
 | 응급 | 000 | 24시간 | 24시간 | 24시간 | 생명이 위험할 때 |
 
-PANDA는 평소 월요일부터 금요일까지 오전 9시에서 저녁 7시 30분, 주말에는 오전 9시에서 오후 4시까지 받아요. 12월 28일은 Boxing Day 대체공휴일이라 시간이 줄어들어요. PANDA 연휴 안내 페이지에는 1월 1일이 2026년으로 적혀 있지만, 금요일이라는 요일로 보면 2027년 1월 1일을 말하는 거예요.
+PANDA는 평소 월요일부터 금요일까지 오전 9시에서 저녁 7시 30분, 주말에는 오전 9시에서 오후 4시까지 받아요. 12월 28일은 Boxing Day 대체공휴일이라 시간이 줄어들어요. [PANDA의 2026/27 연휴 안내](https://www.panda.org.au/articles/help-and-support-during-the-holiday-season)에는 1월 1일이 2026년으로 적혀 있어요. 안내된 금요일과 2026/27 연휴 표기에 맞춰 2027년 1월 1일로 정리했어요.
 
-PANDA는 아빠와 파트너도 이용할 수 있는 무료 상담이지만, 위기 대응 서비스는 아니에요. 지금 위험하다고 느껴지면 PANDA를 기다리지 말고 000이나 Lifeline으로 바로 연결해요.
+PANDA 헬프라인은 임신 중부터 아기가 12개월이 될 때까지 엄마, 아빠, 파트너와 지원자가 이용할 수 있는 무료 상담이에요. 위기 대응 서비스는 아니에요. 지금 위험하다고 느껴지면 PANDA를 기다리지 말고 000이나 Lifeline으로 바로 연결해요.
 
-Medicare Mental Health는 무료 전화로 지역의 정신건강 서비스를 안내하고 연결해줘요. 다만 공휴일에는 쉬기 때문에 연휴 중에는 다른 창구를 먼저 떠올리는 게 좋아요. Beyond Blue 온라인 채팅은 운영 시간이 정해져 있어서, 이용하기 전에 사이트에서 시간을 확인해요.
+Medicare Mental Health는 무료 전화로 지역의 정신건강 서비스를 안내하고 연결해줘요. 다만 공휴일에는 쉬기 때문에 연휴 중에는 다른 창구를 먼저 떠올리는 게 좋아요. [Beyond Blue 공식 안내](https://www.beyondblue.org.au/get-support/talk-to-a-counsellor)에 따르면 전화와 온라인 웹채팅 상담 모두 24시간 이용할 수 있어요. 웹채팅은 무료이고 전화에는 시내 통화 요금이 적용될 수 있어요.
 
 ## 한국어로 상담받고 싶으면 어떻게 연결해요?
 
@@ -77,7 +77,7 @@ Better Health Channel은 이 통화가 시내 통화 요금 수준이라고 안�
 
 ## 아이가 좀 큰 엄마도 PANDA에 전화할 수 있나요?
 
-PANDA는 임신 중이거나 출산 후 아이를 키우는 초기 부모 시기를 주로 다뤄요. 그 시기가 지났다면 24시간 받는 Beyond Blue나, 평일 낮에 지역 서비스를 연결해주는 Medicare Mental Health가 더 잘 맞을 수 있어요.
+[PANDA 헬프라인 공식 안내](https://www.panda.org.au/articles/pandas-national-perinatal-mental-health-helpline)에 따르면 임신 중부터 아기가 12개월이 될 때까지 부모와 지원자를 도와요. 그 시기가 지났다면 24시간 받는 Beyond Blue나, 평일 낮에 지역 서비스를 연결해주는 Medicare Mental Health가 더 잘 맞을 수 있어요.
 
 어느 창구가 맞는지 헷갈려도 괜찮아요. 처음 건 곳이 나와 맞지 않으면 상담사가 더 알맞은 곳을 알려주기도 해요. 오늘 할 일은 하나예요. 위에 정리한 번호를 휴대폰에 저장해두고, 힘든 순간이 오면 혼자 버티지 말고 전화해요.
 
@@ -90,8 +90,11 @@ https://blog.naver.com/PostView.naver?blogId=ai-in-syd&Redirect=View&logNo=22434
 https://blog.naver.com/ai-in-syd/224450309165
 
 참고한 공식 안내
+- PANDA 헬프라인 대상 및 시간: https://www.panda.org.au/articles/pandas-national-perinatal-mental-health-helpline
+- PANDA 2026/27 연휴 운영: https://www.panda.org.au/articles/help-and-support-during-the-holiday-season
 - PANDA (Perinatal Anxiety & Depression Australia): https://panda.org.au
 - Lifeline Australia: https://www.lifeline.org.au
+- Beyond Blue 전화·웹채팅 상담: https://www.beyondblue.org.au/get-support/talk-to-a-counsellor
 - Beyond Blue: https://www.beyondblue.org.au
 - Better Health Channel: https://www.betterhealth.vic.gov.au
 - Australian Government Department of Health: https://www.health.gov.au
