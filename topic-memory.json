@@ -322,6 +322,11 @@
       "title": "NSW 학교 매점 메뉴 규정, 75% Everyday와 음료·생일 간식 기준"
     },
     {
+      "slug": "australia-daycare-sick-child-return-exclusion-guide",
+      "date": "2026-10-24",
+      "title": "호주 데이케어 아픈 아이 등원 기준, 구토·설사 24시간과 의사 소견서"
+    },
+    {
       "slug": "sydney-child-opal-weekend-fare-cap-guide",
       "date": "2026-10-25",
       "title": "시드니 어린이 오팔카드, 금·주말 하루 $4.80 상한과 나이별 요금"
@@ -330,6 +335,11 @@
       "slug": "nsw-primary-school-report-c-grades-guide",
       "date": "2026-10-26",
       "title": "호주 NSW 초등학교 성적표, C의 뜻과 담임에게 물어볼 질문"
+    },
+    {
+      "slug": "australia-child-specialist-referral-validity-guide",
+      "date": "2026-10-27",
+      "title": "호주 전문의 의뢰서 유효기간, 아이 진료 12개월은 언제부터일까요"
     },
     {
       "slug": "australia-working-parents-right-to-disconnect-guide",
@@ -370,6 +380,81 @@
       "slug": "australia-child-my-health-record-parent-access-guide",
       "date": "2026-11-04",
       "title": "호주 아이 My Health Record 보는 법, 만 14세가 되면 부모 접근은 어떻게 달라질까요?"
+    },
+    {
+      "slug": "nsw-school-excursion-consent-korean-guide",
+      "date": "2026-11-05",
+      "title": "NSW 학교 소풍 동의서, 한국어로 읽고 무엇을 확인하면 될까요?"
+    },
+    {
+      "slug": "australia-kids-toy-recall-check-guide",
+      "date": "2026-11-06",
+      "title": "호주 아이 장난감 리콜 확인법, 모델번호부터 후속 조치까지 알아봐요"
+    },
+    {
+      "slug": "australia-parent-pathways-under-6-support-guide",
+      "date": "2026-11-08",
+      "title": "호주 Parent Pathways 이용법, 6세 미만 아이 부모가 자발적으로 받는 지원"
+    },
+    {
+      "slug": "nsw-school-parent-volunteer-wwcc-guide",
+      "date": "2026-11-09",
+      "title": "NSW 학교 학부모 봉사, WWCC가 필요한 활동과 신청 방법"
+    },
+    {
+      "slug": "australia-child-escript-token-pharmacy-guide",
+      "date": "2026-11-10",
+      "title": "호주 아이 전자처방전, 문자 토큰으로 약 받는 법과 분실 문의 방법"
+    },
+    {
+      "slug": "australia-in-home-care-eligibility-guide",
+      "date": "2026-11-11",
+      "title": "호주 인홈케어 신청 조건, 집으로 오는 IHC 돌봄은 누구에게 가능할까요?"
+    },
+    {
+      "slug": "nsw-primary-composite-classes-parent-guide",
+      "date": "2026-11-12",
+      "title": "NSW 공립초등학교 복식학급, 다른 학년과 한 반이면 무엇이 달라질까요?"
+    },
+    {
+      "slug": "nsw-child-blood-test-preparation-guide",
+      "date": "2026-11-13",
+      "title": "호주 아이 혈액검사 준비, NSW 채혈실 예약·금식 확인법"
+    },
+    {
+      "slug": "australia-sick-child-carers-leave-guide",
+      "date": "2026-11-14",
+      "title": "호주 아이 아플 때 돌봄휴가, 유급·무급 carer's leave와 증빙 확인법"
+    },
+    {
+      "slug": "australia-child-passport-application-guide",
+      "date": "2026-11-16",
+      "title": "호주 아이 여권 신청, 서류·신원 보증인·동의서 준비 가이드"
+    },
+    {
+      "slug": "australia-child-photo-sharing-privacy-guide",
+      "date": "2026-11-17",
+      "title": "호주 아이 사진 온라인 공유, 가족에게 보내기 전 확인할 개인정보와 동의"
+    },
+    {
+      "slug": "australia-newborn-medicare-enrolment-guide",
+      "date": "2026-11-18",
+      "title": "호주 신생아 Medicare 등록, 출생 후 준비할 서류와 myGov 확인 순서"
+    },
+    {
+      "slug": "nsw-child-bike-helmet-footpath-safety-guide",
+      "date": "2026-11-19",
+      "title": "NSW 아이 자전거 타기 전, 헬멧·보도·안전한 장소 확인법"
+    },
+    {
+      "slug": "nsw-family-national-park-camping-safety-guide",
+      "date": "2026-11-21",
+      "title": "NSW 아이와 국립공원 캠핑 전, 예약·물·화기·알림 확인법"
+    },
+    {
+      "slug": "australia-child-online-gaming-chat-safety-guide",
+      "date": "2026-11-22",
+      "title": "호주 아이 온라인 게임 시작 전, 채팅·친구·신고 설정 확인법"
     },
     {
       "slug": "nsw-portable-inflatable-pool-safety-guide",
@@ -457,6 +542,11 @@
       "title": "NSW 여름방학 돌봄 예약, CCS는 어떻게 확인해요? 14주 쉬었다면 챙길 myGov 체크리스트"
     },
     {
+      "slug": "nsw-family-road-trip-rest-area-map",
+      "date": "2026-12-13",
+      "title": "NSW 여름방학 가족 자동차 여행, 방향별 휴게소와 필요한 시설 찾기"
+    },
+    {
       "slug": "australia-bringing-child-medicine-from-korea-guide",
       "date": "2026-12-14",
       "title": "호주 약 반입 규정, 한국에서 아이 약 가져올 때 3개월치와 영문 처방전 확인법"
@@ -500,6 +590,11 @@
       "slug": "australia-christmas-button-battery-safety-guide",
       "date": "2026-12-23",
       "title": "크리스마스 선물 속 단추전지, 아이가 삼켰을 때 호주 대처법"
+    },
+    {
+      "slug": "australia-holiday-season-mum-mental-health-helplines-guide",
+      "date": "2026-12-24",
+      "title": "호주 연말 연휴에 마음이 지친 엄마, 크리스마스에도 연결되는 상담 전화 정리"
     }
   ]
 }
