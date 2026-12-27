@@ -9,7 +9,7 @@
 ## Blog Content
 
 ### Summary (writer reference, not a mandatory public box)
-연말 공휴일 때문에 센터링크 가족 지급(FTB, Parenting Payment 등)이 앞당겨 들어온 집이 많아요. 원래 12월 28일(월) 지급이던 집은 12월 24일(목)에 받았고 다음 지급은 2027년 1월 11일(월)이라, 한 번 받은 돈으로 18일을 버텨야 해요(Services Australia 공휴일 지급일 표 기준). 조기 지급은 추가 돈이 아니라 원래 받을 돈이 먼저 들어온 거예요. 1월 개학 준비비까지 겹쳐 빠듯하다면 FTB Part A를 2주마다 받으며 지급률이 자녀 1명 기준 기본율 이상이면 선지급 신청 대상이 될 수 있어요. 다른 자격 조건도 확인해야 해요. 미상환 FTB 선지급 합계 한도는 $1,430.46이고, 기존 선지급과 자격에 따라 실제 한도는 달라져요. 상환은 다음 13번의 지급에서 나눠 이뤄져요.
+연말 공휴일 때문에 센터링크 가족 지급(FTB, Parenting Payment 등)이 앞당겨 들어온 집이 많아요. 원래 12월 28일(월) 지급이던 집은 12월 24일(목)에 받았고 다음 지급은 2027년 1월 11일(월)이라, 한 번 받은 돈으로 18일을 버텨야 해요(Services Australia 공휴일 지급일 표 기준). 조기 지급은 추가 돈이 아니라 원래 받을 돈이 먼저 들어온 거예요. 1월 개학 준비비까지 겹쳐 빠듯하다면 FTB Part A를 2주마다 받으며 지급률이 자녀 1명 기준 기본율 이상이면 선지급 신청 대상이 될 수 있어요. 다른 자격 조건도 확인해야 해요. 정기와 일회성을 합친 미상환 FTB 선지급 총한도는 $1,430.46이고, 자격과 기존 선지급 잔액에 따라 실제 신청 가능 금액은 달라져요. 상환은 다음 13번의 지급에서 나눠 이뤄져요.
 
 ### Sections
 
@@ -34,7 +34,7 @@ Advance payment는 센터링크 지급의 일부를 미리 일시금으로 받�
 
 #### 얼마까지, 어떻게 갚나 (FTB Part A 기준)
 - 두 가지 방식이 있어요. 정기 선지급(regular advance)은 만 13세 미만 자녀 1명 표준 지급률의 3.75%를 26주마다 받는 방식이고, 일회성 선지급(one-off advance)은 연간 지급액의 최대 7.5%(FTB Part A Supplement 제외)를 한 번에 받는 방식이에요.
-- 일회성 7.5%는 추가 지급 항목을 포함하되 FTB Part A Supplement는 제외해요. 정기와 일회성을 합친 미상환 FTB 선지급 한도는 $1,430.46이며 기존 선지급과 자격에 따라 이용 가능한 금액은 달라져요.
+- 일회성 최대 7.5%는 추가 지급 항목을 포함하되 FTB Part A Supplement는 제외해요. 정기와 일회성을 합친 미상환 FTB 선지급 한도는 $1,430.46이며 기존 선지급과 자격에 따라 이용 가능한 금액은 달라져요.
 - 2026-27년 FTB Part A 최대 지급률은 0~12세 자녀 1인당 2주 $235.48, 13~15세와 학업 요건을 충족하는 16~19세 $306.46예요. 최대 지급률을 받는 0~12세 자녀 2명 가정이라면 연간 약 $12,245이고, 7.5%는 약 $918이에요(공식 비율로 계산한 대략치, 실제 금액은 소득과 자녀 수에 따라 달라서 앱에서 확인).
 - 갚는 방법: 받은 금액을 13으로 나눈 만큼 다음 지급일부터 13번(약 6개월) 자동으로 빠져요. 위 예시 $918이면 2주마다 약 $70.60이 덜 들어와요. 더 빨리 갚고 싶으면 상환액을 올리거나 조기 상환할 수 있어요.
 - 센터링크 지급을 그만 받게 되어도 남은 금액은 갚아야 해요.
@@ -114,7 +114,7 @@ Advance payment는 센터링크 지급의 일부를 미리 일시금으로 받�
 
 ## 공식 자료 링크
 
-- 공휴일 보고·지급일: https://www.servicesaustralia.gov.au/public-holiday-reporting-and-payment-dates?context=64107
+- [공휴일 보고·지급일](https://www.servicesaustralia.gov.au/public-holiday-reporting-and-payment-dates?context=64107)
 - 연말 지급일 안내: https://www.servicesaustralia.gov.au/getting-ready-for-christmas-dont-forget-to-check-your-centrelink-dates
 - Advance payment: https://www.servicesaustralia.gov.au/advance-payment?context=22151
 - FTB Part A 지급률: https://www.servicesaustralia.gov.au/family-tax-benefit-part-payment-rates?context=22151
