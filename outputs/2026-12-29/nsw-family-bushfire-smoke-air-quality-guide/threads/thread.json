@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "slug": "nsw-family-bushfire-smoke-air-quality-guide",
+  "format": "information",
+  "topic_tag": "호주육아",
+  "posts": [
+    {
+      "text": "아이와 외출 전 공기질이 걱정되면 NSW Air Quality에서 동네나 우편번호로 가까운 관측소를 찾아봐요. 관측값은 장소와 시간에 따라 달라요. 단계별 건강 안내도 함께 읽어요."
+    },
+    {
+      "text": "연기가 많으면 야외 활동을 미루고, 긴급 경보와 대피 지시는 따라야 해요. 천식이 있는 아이는 의사와 행동계획을 준비해요. 호흡 곤란 등 의료 응급상황에는 000에 전화해요.\n\nhttps://www.health.nsw.gov.au/environment/bushfire/Pages/bushfire-protection.aspx"
+    }
+  ],
+  "sources": [
+    "https://www.airquality.nsw.gov.au/health-advice/air-quality-categories",
+    "https://www.airquality.nsw.gov.au/",
+    "https://www.health.nsw.gov.au/environment/bushfire/Pages/know-high-risk.aspx",
+    "https://www.health.nsw.gov.au/environment/bushfire/Pages/bushfire-protection.aspx"
+  ]
+}
