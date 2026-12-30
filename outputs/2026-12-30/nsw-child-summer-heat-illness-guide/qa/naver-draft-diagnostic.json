@@ -1,0 +1,6 @@
+{
+  "directAttempt": "failed at Chrome startup; no publication confirmed",
+  "draftDiagnostic": "Could not detect blog ID — are you logged in? Run with --login first, or set NAVER_BLOG_ID env var.",
+  "draftExitCode": 1,
+  "recordedAt": "2026-12-30"
+}
