@@ -1,0 +1,8 @@
+{
+  "workflowRun": 52729618811,
+  "stage": "Verify Threads authentication",
+  "errorType": "OAuthException",
+  "errorCode": 190,
+  "reason": "Access token expired on 2026-10-19. Publication step was skipped.",
+  "recordedAt": "2026-12-30"
+}
