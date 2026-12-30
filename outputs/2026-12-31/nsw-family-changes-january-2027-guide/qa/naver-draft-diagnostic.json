@@ -1,0 +1,6 @@
+{
+  "directAttempt": "not attempted; session is logged out (no NID_AUT cookie)",
+  "draftDiagnostic": "Could not detect blog ID — are you logged in? Run with --login first, or set NAVER_BLOG_ID env var.",
+  "draftExitCode": 1,
+  "recordedAt": "2026-12-31"
+}
