@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>아이가 블루보틀에 쏘였을 때 응급처치</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #26282b; font-family: "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif; }
+.card { width: 1080px; height: 1350px; position: relative; overflow: hidden; background: #15191c; color: #f7f7ef; padding: 110px 90px; display: flex; flex-direction: column; justify-content: center; }
+.handle { position: absolute; top: 55px; right: 65px; font-size: 27px; font-weight: 700; color: #c6f135; }
+.kicker { font-size: 30px; letter-spacing: .06em; font-weight: 700; color: #c6f135; margin: 0 0 32px; }
+h1, h2, p { margin: 0; word-break: keep-all; }
+h1, h2 { font-weight: 850; line-height: 1.22; letter-spacing: -.05em; }
+h1 { font-size: 100px; }
+h2 { font-size: 72px; }
+p { font-size: 42px; line-height: 1.5; margin-top: 35px; color: #d9dcd7; }
+.note { font-size: 30px; line-height: 1.45; color: #9ea39b; margin-top: 40px; }
+.cover { background: #c6f135; color: #15191c; }
+.cover .handle, .cover .kicker { color: #283516; }
+.cover p { color: #293516; }
+.light { background: #f1f0e7; color: #171b1e; }
+.light .handle, .light .kicker { color: #33541d; }
+.light p { color: #343a35; }
+.light .note { color: #555a51; }
+.hero-num { font-size: 300px; font-weight: 900; line-height: 1; letter-spacing: -.06em; color: #c6f135; margin: 0 0 20px; }
+.hero-num small { font-size: 130px; letter-spacing: -.03em; }
+.money { font-size: 160px; white-space: nowrap; }
+.dates { display: flex; align-items: center; gap: 30px; font-size: 52px; font-weight: 800; letter-spacing: -.03em; margin-top: 10px; }
+.dates .arrow { color: #c6f135; }
+.statement { background: #101416; }
+.statement h2, .cta h2 { color: #c6f135; }
+.sheet { background: #202920; padding: 120px 80px 90px; }
+.sheet h2 { font-size: 62px; color: #c6f135; }
+.sheet ul { list-style: none; padding: 0; margin: 34px 0 0; }
+.sheet li { padding: 22px 0; border-top: 2px solid #55634d; font-size: 36px; line-height: 1.4; word-break: keep-all; }
+.sheet li:last-child { border-bottom: 2px solid #55634d; }
+.sheet strong { color: #c6f135; }
+.cta { background: #19211b; }
+.cta h2 { font-size: 110px; }
+.rows { margin-top: 50px; }
+.row { display: flex; justify-content: space-between; align-items: baseline; gap: 30px; padding: 30px 0; border-top: 3px solid #b9bcae; }
+.row:last-child { border-bottom: 3px solid #b9bcae; }
+.row span { font-size: 42px; font-weight: 600; word-break: keep-all; }
+.row b { font-size: 84px; font-weight: 900; letter-spacing: -.05em; white-space: nowrap; }
+.sheet li { display: flex; justify-content: space-between; gap: 30px; }
+.sheet li b { color: #f7f7ef; text-align: right; }
+.sheet strong { white-space: nowrap; }
+.big { font-size: 230px; }
+.date-num { font-size: 220px; white-space: nowrap; margin: 0; }
+.row em { display: block; font-style: normal; font-size: 32px; font-weight: 500; color: #4b5149; margin-top: 8px; }
+.steps { list-style: none; counter-reset: s; padding: 0; margin: 50px 0 0; }
+.steps li { counter-increment: s; display: flex; align-items: baseline; gap: 34px; padding: 26px 0; border-top: 3px solid #b9bcae; font-size: 44px; font-weight: 600; word-break: keep-all; }
+.steps li::before { content: counter(s); font-size: 56px; font-weight: 900; color: #33541d; width: 40px; }
+.steps li:last-child { border-bottom: 3px solid #b9bcae; }
+.sheet li b { font-weight: 600; }
+.row b.txt { font-size: 50px; letter-spacing: -.03em; text-align: right; }
+.pair { display: flex; align-items: baseline; gap: 50px; margin-bottom: 10px; white-space: nowrap; }
+.pair .hero-num { font-size: 230px; margin: 0; }
+.pair .hero-num small { font-size: 100px; }
+.bars { margin-top: 60px; }
+.bar-label { display: flex; justify-content: space-between; align-items: baseline; font-size: 48px; font-weight: 700; }
+.bar-label b { font-size: 130px; font-weight: 900; letter-spacing: -.05em; line-height: 1.1; }
+.track { height: 44px; background: #d5d6c8; margin: 12px 0 44px; }
+.fill { height: 100%; background: #33541d; }
+.fill.alt { background: #8b9182; }
+.signs { list-style: none; padding: 0; margin: 46px 0 0; }
+.signs li { padding: 25px 0; border-top: 3px solid #b9bcae; font-size: 43px; font-weight: 600; line-height: 1.4; word-break: keep-all; }
+.signs li:last-child { border-bottom: 3px solid #b9bcae; }
+.cover h1 { font-size: 190px; line-height: 1.16; }
+.cover p { font-size: 52px; margin-top: 50px; }
+.cover .kicker, .hook .kicker, .statement .kicker, .cta .kicker { font-size: 38px; }
+.hook h2 { font-size: 112px; }
+.hook p, .cta p { font-size: 52px; margin-top: 50px; }
+.statement h2 { font-size: 120px; }
+.statement p { font-size: 46px; }
+.cta h2 { font-size: 170px; white-space: nowrap; }
+.light h2 { font-size: 84px; }
+.hero-num small { margin-left: 14px; }
+.sheet li.step { justify-content: flex-start; }
+.sheet li.step strong { width: 36px; }
+.sheet li.step b { text-align: left; }
+</style>
+</head>
+<body>
+<section class="card cover"><span class="handle">@aussie.umma</span><div class="kicker">호주 바다 응급처치</div><h1>아이가<br>블루보틀에<br>쏘였다면</h1><p>NSW 바닷가에서 바로 할 일을<br>순서대로 정리했어요</p></section>
+<section class="card hook"><span class="handle">@aussie.umma</span><div class="kicker">해파리에는 식초라고요?</div><h2>블루보틀에는<br>식초를 붓지 않아요</h2><p>통증이 더 심해질 수 있어요.<br>NSW 바다에서 흔한 블루보틀은<br>바닷물과 온수로 처치해요.</p><div class="note">Healthdirect, ANZCOR 안내 기준</div></section>
+<section class="card light"><span class="handle">@aussie.umma</span><div class="kicker">블루보틀일까요?</div><h2>파란 공기주머니와<br>긴 촉수가 보여요</h2><div class="rows"><div class="row"><span>흔한 곳</span><b class="txt">호주 동쪽 해안</b></div><div class="row"><span>느낌</span><b class="txt">쏘이면 바로 강한 통증</b></div><div class="row"><span>피부</span><b class="txt">붉은 물결 모양 선</b></div></div><p>어떤 해파리인지 헷갈리면<br>라이프가드에게 확인을 부탁하세요.</p></section>
+<section class="card light"><span class="handle">@aussie.umma</span><div class="kicker">쏘인 직후</div><h2>수돗물 말고<br>바닷물로 헹궈요</h2><ol class="steps"><li>물 밖으로 나와 라이프가드 찾기</li><li>아이를 쉬게 하고 곁에서 지켜보기</li><li>바닷물로 촉수 씻어내기</li><li>남은 촉수는 수건으로 손을 감싸고 떼기</li></ol><p>쏘인 곳은 문지르지 않아요.<br>생수로 헹구는 것도 피해 주세요.</p></section>
+<section class="card hero"><span class="handle">@aussie.umma</span><div class="kicker">촉수를 떼어낸 다음, 온수</div><div class="pair"><div class="hero-num">45<small>도 이하</small></div></div><div class="pair"><div class="hero-num">20<small>분</small></div></div><p>아이에게 대기 전에 어른이 온도를<br>먼저 확인하고, 담그는 동안에도<br>피부를 계속 살펴요.</p><p>담그기 어려우면 따뜻한 샤워도 괜찮아요.<br>끓는 물은 절대 쓰지 않아요.</p><div class="note">Healthdirect 안내 기준. 시간은 기관마다 조금씩 달라요.<br>20분 뒤에도 아프면 13 11 26에 물어보세요.</div></section>
+<section class="card light"><span class="handle">@aussie.umma</span><div class="kicker">온수와 얼음팩을 비교했더니</div><h2>20분 뒤 통증이<br>줄었다고 답한 비율</h2><div class="bars"><div class="bar-label"><span>온수</span><b>87%</b></div><div class="track"><div class="fill" style="width:87%"></div></div><div class="bar-label"><span>얼음팩</span><b>33%</b></div><div class="track" style="margin-bottom:0"><div class="fill alt" style="width:33%"></div></div></div><p>온수가 없을 때는 천에 싼 얼음을 대요.</p><div class="note">블루보틀에 쏘인 것으로 보이는 96명을 비교한 시험이에요.<br>어린이만 대상으로 한 연구는 아니에요.<br>출처: Loten 외, Med J Aust 2006</div></section>
+<section class="card statement"><span class="handle">@aussie.umma</span><div class="kicker">북쪽으로 휴가 간다면</div><h2>열대 바다에서는<br>000과 식초가<br>먼저예요</h2><p>퀸즐랜드 Bundaberg 북쪽이나<br>서호주 Geraldton 북쪽에서는<br>생명을 위협하는 해파리일 수 있어요.</p><p>물 밖으로 나와 000에 전화하고,<br>식초를 30초 이상 충분히 부어요.<br>순서는 000의 안내를 따라 주세요.</p></section>
+<section class="card light"><span class="handle">@aussie.umma</span><div class="kicker">이런 모습이면</div><h2>바로 000에<br>전화해요</h2><ul class="signs"><li>숨쉬기 힘들어하거나 쌕쌕거려요</li><li>혀나 목이 붓거나 목소리가 쉬어요</li><li>창백하고 축 늘어지거나 쓰러져요</li><li>통증이 계속되거나 온몸으로 번져요</li><li>쏘인 면적이 팔다리 절반 이상이에요</li><li>눈처럼 민감한 부위를 쏘였어요</li></ul><div class="note">SCHN, ANZCOR 안내 기준</div></section>
+<section class="card sheet"><span class="handle">@aussie.umma</span><div class="kicker">NSW 등 비열대 바다 기준</div><h2>블루보틀 처치 순서</h2><ul><li class="step"><strong>1</strong><b>물 밖으로, 라이프가드 찾기</b></li><li class="step"><strong>2</strong><b>바닷물로 촉수 떼어내기</b></li><li class="step"><strong>3</strong><b>45도 이하 온수에 20분 (어른이 먼저 확인)</b></li><li><strong>온수 없으면</strong><b>천에 싼 얼음</b></li><li><strong>하지 않기</strong><b>식초, 문지르기,<br>수돗물 헹굼, 압박붕대</b></li><li><strong>응급</strong><b>000</b></li><li><strong>독성 상담 (24시간)</strong><b>13 11 26</b></li><li><strong>간호사 상담 (24시간)</strong><b>1800 022 222</b></li></ul><div class="note" style="margin-top:28px;color:#c3c9bd">Bundaberg 북쪽, Geraldton 북쪽 열대 바다는 000과 식초가 먼저예요.<br>출처: Healthdirect, SCHN, ANZCOR, NSW Poisons Information Centre<br>2027년 1월 2일 확인</div></section>
+<section class="card cta"><span class="handle">@aussie.umma</span><div class="kicker">바다 가기 전에 꺼내 볼 순서</div><h2>저장하기 →</h2><p>이번 여름 바다에 같이 가는<br>가족과 친구에게도 보내 주세요.</p></section>
+</body>
+</html>
