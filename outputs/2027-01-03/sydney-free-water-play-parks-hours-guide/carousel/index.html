@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>시드니 무료 물놀이터 9곳</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #26282b; font-family: "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif; }
+.card { width: 1080px; height: 1350px; position: relative; overflow: hidden; background: #15191c; color: #f7f7ef; padding: 110px 90px; display: flex; flex-direction: column; justify-content: center; }
+.handle { position: absolute; top: 55px; right: 65px; font-size: 27px; font-weight: 700; color: #c6f135; }
+.kicker { font-size: 30px; letter-spacing: .06em; font-weight: 700; color: #c6f135; margin: 0 0 32px; }
+h1, h2, p { margin: 0; word-break: keep-all; }
+h1, h2 { font-weight: 850; line-height: 1.22; letter-spacing: -.05em; }
+h1 { font-size: 100px; }
+h2 { font-size: 72px; }
+p { font-size: 42px; line-height: 1.5; margin-top: 35px; color: #d9dcd7; }
+.note { font-size: 30px; line-height: 1.45; color: #9ea39b; margin-top: 40px; }
+.cover { background: #c6f135; color: #15191c; }
+.cover .handle, .cover .kicker { color: #283516; }
+.cover p { color: #293516; }
+.light { background: #f1f0e7; color: #171b1e; }
+.light .handle, .light .kicker { color: #33541d; }
+.light p { color: #343a35; }
+.light .note { color: #555a51; }
+.hero-num { font-size: 300px; font-weight: 900; line-height: 1; letter-spacing: -.06em; color: #c6f135; margin: 0 0 20px; }
+.hero-num small { font-size: 130px; letter-spacing: -.03em; }
+.money { font-size: 160px; white-space: nowrap; }
+.dates { display: flex; align-items: center; gap: 30px; font-size: 52px; font-weight: 800; letter-spacing: -.03em; margin-top: 10px; }
+.dates .arrow { color: #c6f135; }
+.statement { background: #101416; }
+.statement h2, .cta h2 { color: #c6f135; }
+.sheet { background: #202920; padding: 120px 80px 90px; }
+.sheet h2 { font-size: 62px; color: #c6f135; }
+.sheet ul { list-style: none; padding: 0; margin: 34px 0 0; }
+.sheet li { padding: 22px 0; border-top: 2px solid #55634d; font-size: 36px; line-height: 1.4; word-break: keep-all; }
+.sheet li:last-child { border-bottom: 2px solid #55634d; }
+.sheet strong { color: #c6f135; }
+.cta { background: #19211b; }
+.cta h2 { font-size: 110px; }
+.rows { margin-top: 50px; }
+.row { display: flex; justify-content: space-between; align-items: baseline; gap: 30px; padding: 30px 0; border-top: 3px solid #b9bcae; }
+.row:last-child { border-bottom: 3px solid #b9bcae; }
+.row span { font-size: 42px; font-weight: 600; word-break: keep-all; }
+.row b { font-size: 84px; font-weight: 900; letter-spacing: -.05em; white-space: nowrap; }
+.sheet li { display: flex; justify-content: space-between; gap: 30px; }
+.sheet li b { color: #f7f7ef; text-align: right; }
+.sheet strong { white-space: nowrap; }
+.big { font-size: 230px; }
+.date-num { font-size: 220px; white-space: nowrap; margin: 0; }
+.row em { display: block; font-style: normal; font-size: 32px; font-weight: 500; color: #4b5149; margin-top: 8px; }
+.steps { list-style: none; counter-reset: s; padding: 0; margin: 50px 0 0; }
+.steps li { counter-increment: s; display: flex; align-items: baseline; gap: 34px; padding: 26px 0; border-top: 3px solid #b9bcae; font-size: 44px; font-weight: 600; word-break: keep-all; }
+.steps li::before { content: counter(s); font-size: 56px; font-weight: 900; color: #33541d; width: 40px; }
+.steps li:last-child { border-bottom: 3px solid #b9bcae; }
+.sheet li b { font-weight: 600; }
+.row b.txt { font-size: 50px; letter-spacing: -.03em; text-align: right; }
+.pair { display: flex; align-items: baseline; gap: 50px; margin-bottom: 10px; white-space: nowrap; }
+.pair .hero-num { font-size: 230px; margin: 0; }
+.pair .hero-num small { font-size: 100px; }
+.bars { margin-top: 60px; }
+.bar-label { display: flex; justify-content: space-between; align-items: baseline; font-size: 48px; font-weight: 700; }
+.bar-label b { font-size: 130px; font-weight: 900; letter-spacing: -.05em; line-height: 1.1; }
+.track { height: 44px; background: #d5d6c8; margin: 12px 0 44px; }
+.fill { height: 100%; background: #33541d; }
+.fill.alt { background: #8b9182; }
+.signs { list-style: none; padding: 0; margin: 46px 0 0; }
+.signs li { padding: 25px 0; border-top: 3px solid #b9bcae; font-size: 43px; font-weight: 600; line-height: 1.4; word-break: keep-all; }
+.signs li:last-child { border-bottom: 3px solid #b9bcae; }
+.cover h1 { font-size: 190px; line-height: 1.16; }
+.cover p { font-size: 52px; margin-top: 50px; }
+.cover .kicker, .hook .kicker, .statement .kicker, .cta .kicker { font-size: 38px; }
+.hook h2 { font-size: 112px; }
+.hook p, .cta p { font-size: 52px; margin-top: 50px; }
+.statement h2 { font-size: 120px; }
+.statement p { font-size: 46px; }
+.cta h2 { font-size: 170px; white-space: nowrap; }
+.light h2 { font-size: 84px; }
+.hero-num small { margin-left: 14px; }
+.sheet li.step { justify-content: flex-start; }
+.sheet li.step strong { width: 36px; }
+.sheet li.step b { text-align: left; }
+.sheet li { font-size: 32px; padding: 17px 0; }
+.sheet li strong { color: #f7f7ef; }
+.sheet li b { color: #c6f135; }
+.sheet li b small { display: block; font-size: 25px; font-weight: 500; color: #c3c9bd; margin-top: 2px; }
+.sheet li { align-items: center; line-height: 1.25; }
+.row em { font-weight: 500; }
+.money { font-size: 210px; }
+</style>
+</head>
+<body>
+<section class="card cover"><span class="handle">@aussie.umma</span><div class="kicker">물 나오는 시간까지 확인했어요</div><h1 style="font-size:160px">시드니<br>무료 물놀이터<br>9곳</h1><p>쉬는 요일과 여는 시간을<br>한 장으로 정리했어요</p></section>
+<section class="card hook"><span class="handle">@aussie.umma</span><div class="kicker">수영복까지 입혀서 갔는데</div><h2>공원은 열렸고<br>물만 안 나온다면?</h2><p>물놀이터는 공원 시간과<br>물 나오는 시간이 따로예요.<br>쉬는 요일이 있는 곳도 있어요.</p></section>
+<section class="card light"><span class="handle">@aussie.umma</span><div class="kicker">요일부터 확인해요</div><h2>월요일과 화요일에<br>쉬는 곳이 있어요</h2><div class="rows"><div class="row"><span>Pirrama Park<em>Pyrmont</em></span><b class="txt">화요일 휴무</b></div><div class="row"><span>Mary O'Brien Reserve<em>Zetland</em></span><b class="txt">화요일 휴무</b></div><div class="row"><span>Walter Gors<em>Dee Why</em></span><b class="txt">월요일 휴무</b></div></div><div class="note">출처: City of Sydney, Northern Beaches Council</div></section>
+<section class="card light"><span class="handle">@aussie.umma</span><div class="kicker">한낮 더위를 피하고 싶다면</div><h2>아침 8시부터<br>저녁 8시까지</h2><div class="rows"><div class="row"><span>Pirrama Park<em>Pyrmont</em></span><b class="txt">오전 8시부터</b></div><div class="row"><span>Mary O'Brien Reserve<em>Zetland</em></span><b class="txt">오전 8시~오후 8시</b></div><div class="row"><span>Parramatta 쪽 3곳<em>James Ruse, Ollie Webb, Philip Ruddock</em></span><b class="txt">오후 8시까지</b></div></div><p>나머지는 오전 9시나 10시에 물이 켜져요.</p><div class="note">출처: City of Sydney, City of Parramatta</div></section>
+<section class="card statement"><span class="handle">@aussie.umma</span><div class="kicker">공휴일 나들이라면</div><h2>올해<br>Australia Day는<br>화요일이에요</h2><p>Pirrama Park와 Mary O'Brien Reserve가<br>쉬는 요일이에요. 매일 여는 Steel Park<br>(Marrickville)도 함께 봐두세요.</p></section>
+<section class="card hero"><span class="handle">@aussie.umma</span><div class="kicker">여름에는 입장료가 있는 곳</div><h2>Campbelltown<br>Billabong 가족권</h2><div class="hero-num money" style="margin-top:50px">$23.30</div><p>10월부터 4월까지는 유료예요.<br>만 5세 이하는 입장료를 낸 어른과<br>함께면 무료예요.</p><div class="note">성인 $8.30, 아이 $5.50. 5월~9월은 무료입장.<br>출처: Campbelltown City Council</div></section>
+<section class="card light"><span class="handle">@aussie.umma</span><div class="kicker">언제까지 놀 수 있을까요?</div><h2>물이 꺼지는 때도<br>동네마다 달라요</h2><div class="rows"><div class="row"><span>Greenacre</span><b class="txt">3월까지</b></div><div class="row"><span>Steel Park, Mary O'Brien</span><b class="txt">4월 30일까지</b></div><div class="row"><span>Parramatta 쪽 3곳, Dee Why</span><b class="txt">5월까지</b></div></div><div class="note">출처: CBCity, Inner West Council, City of Sydney,<br>City of Parramatta, Northern Beaches Council</div></section>
+<section class="card hero"><span class="handle">@aussie.umma</span><div class="kicker">배탈 났던 아이는</div><h2>설사가 멎고 최소</h2><div class="hero-num" style="margin-top:40px">2<small>주 뒤에</small></div><p>장염을 일으키는 크립토스포리디움은<br>소독한 물에서도 여러 날 살아남아요.<br>수건도 2주 동안은 따로 써요.</p><div class="note">출처: NSW Health</div></section>
+<section class="card sheet"><span class="handle">@aussie.umma</span><div class="kicker" style="margin-bottom:16px">2027년 1월 3일 확인</div><h2>물 나오는 시간표</h2><ul><li><strong>Pirrama Park</strong><b>8시~18시<small>Pyrmont, 화요일 휴무</small></b></li><li><strong>Mary O'Brien Reserve</strong><b>8시~20시<small>Zetland, 화요일 휴무</small></b></li><li><strong>Steel Park</strong><b>9시~18시<small>Marrickville, 매일</small></b></li><li><strong>James Ruse Reserve</strong><b>9시~20시<small>Parramatta</small></b></li><li><strong>Ollie Webb Reserve</strong><b>9시~20시<small>Parramatta</small></b></li><li><strong>Philip Ruddock</strong><b>9시~20시<small>Dundas Valley</small></b></li><li><strong>Blaxland Riverside Park</strong><b>10시~17시<small>Sydney Olympic Park, 서머타임 기준</small></b></li><li><strong>Greenacre Splash Park</strong><b>10시~18시<small>Greenacre</small></b></li><li><strong>Walter Gors Splash Park</strong><b>10시~17시<small>Dee Why, 월요일 휴무</small></b></li></ul><div class="note" style="margin-top:24px;font-size:26px;color:#c3c9bd">갑자기 닫는 날도 있으니 출발 전에 공식 안내를 확인해요.<br>출처: 각 시청과 Sydney Olympic Park 안내</div></section>
+<section class="card cta"><span class="handle">@aussie.umma</span><div class="kicker">더운 날 아침에 꺼내 볼 시간표</div><h2>저장하기 →</h2><p>방학에 같이 놀러 갈<br>친구에게도 보내 주세요.</p></section>
+</body>
+</html>
